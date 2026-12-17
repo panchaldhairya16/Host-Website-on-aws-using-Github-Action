@@ -1,4 +1,4 @@
-# Hosting a Static Website on AWS EC2 Using GitHub Actions (CI/CD)
+# Hosting a Static Website on AWS EC2 Using GitHub Actions (CI/CD) NGINX
 
 **Technologies:** AWS EC2 | Ubuntu Server | Nginx | Git | GitHub Actions
 
